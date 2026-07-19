@@ -5,7 +5,7 @@ interface Props {
   onSend: (message: string) => void;
 }
 
-export default function ChatInput({ onSend }: Props) {
+export default function ChatInput({ onSend }: Readonly<Props>) {
   const [message, setMessage] = useState("");
 
   const submit = () => {
